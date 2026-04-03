@@ -1,7 +1,7 @@
 import { clearAuthSession, getAccessToken, getRefreshToken, saveAuthSession } from './tokenStorage'
 
 const DEFAULT_TIMEOUT_MS = 12000
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://your-backend.onrender.com/api'
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://gig-insurance-backend.onrender.com/api'
 
 export class ApiError extends Error {
   constructor(message, status, fieldErrors = {}) {
