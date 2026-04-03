@@ -1,6 +1,6 @@
 import { httpRequest } from './http'
 
-const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'http://localhost:9999/api'
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || 'https://your-backend.onrender.com/api'
 
 function request(path, options = {}) {
   return httpRequest(`${API_BASE_URL}${path}`, options)
